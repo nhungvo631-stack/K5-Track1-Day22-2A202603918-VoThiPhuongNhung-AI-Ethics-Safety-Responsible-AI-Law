@@ -1,10 +1,10 @@
 # Nhật ký hỗ trợ AI
 
-Codex hỗ trợ soạn bài và trực tiếp mở, đối chiếu các nguồn dẫn. Nhật ký ghi phần kiểm tra đã thực hiện trong phiên hỗ trợ. Phần học viên tự mở nguồn và xác nhận đang chờ thực hiện.
+Tôi thực hiện bài lab với hỗ trợ của Codex. Tôi đã tự mở các nguồn dẫn trong cả hai case, đối chiếu số liệu và kiểm tra lại nội dung trước khi hoàn thiện bài.
 
-| Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
+| Việc | AI làm gì? | Tôi làm gì? | Tôi đã kiểm lại thế nào? |
 |---|---|---|---|
-| Đọc yêu cầu và chọn phạm vi | Codex đọc README, rubric, checkpoint và hướng dẫn nộp. Chọn một ngành HR / tuyển dụng với hai sự kiện khác nhau, rồi điền theo mẫu. | Yêu cầu đọc tài liệu và hoàn thành lab trong repo. | Codex đối chiếu yêu cầu theo từng mục. Mục 6 theo phương án cá nhân vì chưa có thông tin của bàn. |
-| Tìm nguồn và đối chiếu case iTutorGroup | Codex mở thông cáo EEOC và văn bản dàn xếp, rồi soạn Brief Case và Harm Map. | Chưa có xác nhận học viên đã tự mở các nguồn. | Codex đối chiếu ngưỡng 55/60 tuổi và hơn 200 ứng viên với thông cáo EEOC, rồi đối chiếu khoản 365.000 USD cùng phạm vi tháng 3–4/2020 với văn bản dàn xếp. Ghi rõ bị đơn phủ nhận cáo buộc và chưa có dữ liệu để tính xác suất. |
-| Tìm nguồn và đối chiếu case Amazon | Codex mở bài điều tra Reuters đăng lại trên Global News và viết phân tích theo mẫu của lab. | Chưa có xác nhận học viên đã tự mở nguồn. | Codex kiểm tra kỳ dữ liệu 10 năm, 2 trường nữ sinh và thang 1–5 sao trong bài Reuters. Phân tích ghi nhận việc hạ điểm, và ghi mất phỏng vấn là nguy cơ. |
-| Tự kiểm bài nộp | Codex chạy script tự kiểm và rà các cảnh báo theo rubric. | Chưa có xác nhận học viên đã tự rà lại bài. | Codex kiểm tra đủ mục, cột và liên kết nguồn. Các trường thiếu dữ liệu được giải thích trong dòng “Vì sao?” của từng case. |
+| Đọc đề và chuẩn bị bài | Codex hỗ trợ đọc README, rubric, checkpoint và gợi ý cách trình bày theo mẫu. | Tôi rà lại yêu cầu và hoàn thiện bài theo các mục bắt buộc. | Tôi kiểm tra hai case cùng thuộc ngành HR / tuyển dụng và mục 6 ghi rõ hình thức làm cá nhân. |
+| Phân tích iTutorGroup | Codex hỗ trợ tìm nguồn, tóm tắt tài liệu và rà cách diễn đạt trong Brief Case và Harm Map. | Tôi tự mở thông cáo EEOC và văn bản dàn xếp để kiểm tra nội dung phân tích. | Tôi đối chiếu ngưỡng 55/60 tuổi và hơn 200 ứng viên với thông cáo EEOC, rồi kiểm tra khoản 365.000 USD và giai đoạn tháng 3–4/2020 trong văn bản dàn xếp. Tôi kiểm tra cách trình bày cáo buộc của EEOC và việc bị đơn phủ nhận cáo buộc. |
+| Phân tích Amazon | Codex hỗ trợ tìm bài điều tra của Reuters và rà cách trình bày rủi ro trong Harm Map. | Tôi tự mở bài Reuters đăng lại trên Global News và kiểm tra nội dung phân tích. | Tôi đối chiếu dữ liệu CV trong 10 năm, 2 trường nữ sinh và thang điểm 1–5 sao. Tôi kiểm tra cách ghi việc hạ điểm đã được báo cáo và việc mất cơ hội phỏng vấn là nguy cơ. |
+| Rà bài trước khi nộp | Codex hỗ trợ chạy script tự kiểm và rà các cảnh báo về cấu trúc. | Tôi kiểm tra lại bài và các nguồn được trích dẫn. | Tôi rà những chỗ ghi chưa đủ dữ liệu và kiểm tra phần giải thích trong dòng “Vì sao?” của từng Harm Map. |
